@@ -20,7 +20,7 @@ Diferente de APIs que retornam apenas JSON, este projeto conta com:
 
 ## 🛠️ Tecnologias Utilizadas
 
-*   **Python 3.x**
+*   **Python 3.14.3**
 *   **FastAPI:** Framework moderno e de alta performance.
 *   **PostgreSQL:** Banco de dados relacional de nível empresarial.
 *   **SQLAlchemy:** ORM para mapeamento das entidades.
